@@ -58,7 +58,7 @@ The application includes:
 ## 📫 Contacts
 
 - Email: egorp.2003@example.com
-- Telegram: @zono1d
+- Telegram: [t.me/zono1d](Telegram)
 - GitHub: [BronyLong](https://github.com/BronyLong)
 
 ---
